@@ -127,13 +127,108 @@ namespace IntroProgFundamentalsLoop_ChrisFrench0259182_251007
                 }
 
             }
+        /*
+         * 
+        // Initial character position
+        int x = 10;
+        int y = 5;
+        char character = '*';
 
+        // Set up the console
+        Console.Clear();
+        Console.CursorVisible = false;
 
+        Console.WriteLine("Use arrow keys to move. Press 'Q' to quit.");
 
+        // Game loop
+        while (true)
+        {
+            // Redraw the screen to clear the previous character
+            Console.Clear();
 
+            // Set the new cursor position and write the character
+            Console.SetCursorPosition(x, y);
+            Console.Write(character);
+
+            // Check for key presses
+            if (Console.KeyAvailable)
+            {
+                ConsoleKeyInfo keyInfo = Console.ReadKey(true);
+
+                // Handle key presses
+                switch (keyInfo.Key)
+                {
+                    case ConsoleKey.UpArrow:
+                        if (y > 0) y--;
+                        break;
+                    case ConsoleKey.DownArrow:
+                        if (y < Console.WindowHeight - 1) y++;
+                        break;
+                    case ConsoleKey.LeftArrow:
+                        if (x > 0) x--;
+                        break;
+                    case ConsoleKey.RightArrow:
+                        if (x < Console.WindowWidth - 1) x++;
+                        break;
+                    case ConsoleKey.Q:
+                        // Exit the application
+                        return;
+                }
+            }
+            // Control the frame rate
+            Thread.Sleep(50);
         }
 
 
+        {
+    public partial class Form1 : Form
+    {
+        private Label characterLabel;
+        private const int moveSpeed = 5;
+
+        public Form1()
+        {
+            InitializeComponent();
+
+            // Set up the label to be moved
+            characterLabel = new Label
+            {
+                Text = "*",
+                Font = new Font("Arial", 24, FontStyle.Bold),
+                Location = new Point(50, 50),
+                AutoSize = true
+            };
+            this.Controls.Add(characterLabel);
+            
+            // Allow the form to receive key events
+            this.KeyPreview = true;
+        }
+
+        private void Form1_KeyDown(object sender, KeyEventArgs e)
+        {
+            switch (e.KeyCode)
+            {
+                case Keys.Up:
+                    characterLabel.Top -= moveSpeed;
+                    break;
+                case Keys.Down:
+                    characterLabel.Top += moveSpeed;
+                    break;
+                case Keys.Left:
+                    characterLabel.Left -= moveSpeed;
+                    break;
+                case Keys.Right:
+                    characterLabel.Left += moveSpeed;
+                    break;
+            }
+        }
+
+        */
+
 
     }
+
+
+
+}
 
